@@ -1,0 +1,10 @@
+# Optional LangChain extras.
+# These are intentionally separated from base requirements because some Docker
+# environments hit dependency-resolution or wheel-availability problems.
+# Install only if you need full LangChain integrations:
+#   pip install -r requirements-ai.txt
+
+langchain-text-splitters>=0.3,<0.4
+langchain-openai>=0.3,<0.4
+langchain-google-genai>=2.0,<3.0
+langchain-pinecone>=0.2,<0.3
